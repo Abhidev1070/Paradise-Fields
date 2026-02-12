@@ -3,6 +3,8 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { ProjectModule } from './project/project.module';
 import { AuthModule } from './auth/auth.module';
+import { PlotModule } from './plot/plot.module';
+import { InquiryModule } from './inquiry/inquiry.module';
 
 @Module({
   imports: [
@@ -26,6 +28,8 @@ import { AuthModule } from './auth/auth.module';
 
     ProjectModule,
     AuthModule,
+    PlotModule,
+    InquiryModule,
   ],
 })
 export class AppModule {}
