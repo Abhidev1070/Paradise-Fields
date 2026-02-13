@@ -1,0 +1,163 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36" version="28.0.6">
+  <diagram name="Page-1" id="d-CzfJJPwdKXCAJidZWy">
+    <mxGraphModel dx="1432" dy="-1365" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="THT_Atr7cy0ool074wiI-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-1" target="THT_Atr7cy0ool074wiI-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-1" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 33px;&quot;&gt;RISK MANAGEMENT SYSTEM&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="2240" width="600" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-5" target="THT_Atr7cy0ool074wiI-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-5" value="&lt;div&gt;User Login&lt;span style=&quot;text-align: left;&quot;&gt;&lt;/span&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=0;direction=south;" vertex="1" parent="1">
+          <mxGeometry x="95" y="2310" width="95" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-10" target="THT_Atr7cy0ool074wiI-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-10" value="Dashboard• Assessment Overview• Task Status• MUI DataGrid" style="whiteSpace=wrap;html=1;rounded=0;direction=west;" vertex="1" parent="1">
+          <mxGeometry x="100" y="2450" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-12" target="THT_Atr7cy0ool074wiI-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-12" value="Create New Assessment\n\n• MUI Stepper Wizard\n• react-hook-form" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="2580" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-16" target="THT_Atr7cy0ool074wiI-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-16" target="THT_Atr7cy0ool074wiI-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-16" value="Step 1: General Info\n• Date/Location\n• Reference Data Dropdowns" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="600" y="2580" width="210" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-18" target="THT_Atr7cy0ool074wiI-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-18" target="THT_Atr7cy0ool074wiI-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-18" value="Step 2: Select Members\n\n• Member Module API\n• MUI Autocomplete" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="480" y="2700" width="170" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-20" target="THT_Atr7cy0ool074wiI-51">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1160" y="2465" />
+              <mxPoint x="1160" y="3460" />
+              <mxPoint x="855" y="3460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-20" value="Reference Module\n• Enums\n• Ratings" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="710" y="2450" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-22" target="THT_Atr7cy0ool074wiI-55">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="2740" />
+              <mxPoint x="980" y="3645" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-22" value="Member Module\n• Roles\n• Profiles" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="770" y="2725" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-24" target="THT_Atr7cy0ool074wiI-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-29" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-24" target="THT_Atr7cy0ool074wiI-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-24" value="Step 3: Task Selection\n\n• Task Module API\n• MUI Chips" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="462.5" y="2870" width="205" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-26" value="Task Module\n• Categories\n• Checklists" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="790" y="2870" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-28" target="THT_Atr7cy0ool074wiI-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-39" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-28" target="THT_Atr7cy0ool074wiI-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-28" value="Step 4: Review/Submit\n• POST /assessments\n• TypeORM Save" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="472.5" y="3000" width="185" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-42" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-32" target="THT_Atr7cy0ool074wiI-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-32" value="Assessment Detail View\n\n• Header + Metadata\n• Observations Section" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="80" y="3000" width="185" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-38" target="THT_Atr7cy0ool074wiI-59">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1260" y="2890" />
+              <mxPoint x="1260" y="3795" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-38" value="PostgreSQL DB\n• Assessments\n• Observations" style="ellipse;whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="2840" width="110" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-46" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-41" target="THT_Atr7cy0ool074wiI-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-41" value="Add Observation\n\n• Collapsible MUI Panel\n• Dynamic Form" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="68.75" y="3140" width="207.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-48" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-45" target="THT_Atr7cy0ool074wiI-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-52" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-45" target="THT_Atr7cy0ool074wiI-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-45" value="Select Element &amp; Factors\n\n• Element API\n• Factor Hierarchy Tree" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="265" y="3300" width="255" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-47" value="Element Module\n• Hierarchy\n• Factors" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="650" y="3180" width="190" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-56" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-51" target="THT_Atr7cy0ool074wiI-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-51" value="Set Risk Parameters\n\n• Consequence/Likelihood\n• Reference Data Sliders" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="635" y="3420" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-60" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-55" target="THT_Atr7cy0ool074wiI-59">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-55" value="Assign Team Members\n• Member API\n• MUI Select" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="637.5" y="3600" width="215" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-64" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-59" target="THT_Atr7cy0ool074wiI-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-59" value="Save Observation\n• POST /observations\n• PostgreSQL Transaction" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="642.5" y="3750" width="205" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-63">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="810" y="3920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-68" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="THT_Atr7cy0ool074wiI-63" target="THT_Atr7cy0ool074wiI-67">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-63" value="Update Assessment\n• Risk Calculations\n• Task Status" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="645" y="3890" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="THT_Atr7cy0ool074wiI-67" value="Audit Log\n\n• Timestamped Record\n• User/System Actions" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="642.5" y="4020" width="205" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

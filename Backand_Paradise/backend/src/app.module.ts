@@ -5,6 +5,7 @@ import { ProjectModule } from './project/project.module';
 import { AuthModule } from './auth/auth.module';
 import { PlotModule } from './plot/plot.module';
 import { InquiryModule } from './inquiry/inquiry.module';
+import { ImagesModule } from './images/images.module';
 
 @Module({
   imports: [
@@ -30,6 +31,7 @@ import { InquiryModule } from './inquiry/inquiry.module';
     AuthModule,
     PlotModule,
     InquiryModule,
+    ImagesModule,
   ],
 })
 export class AppModule {}

@@ -24,8 +24,16 @@ export default function Project() {
   });
 
   const loadProjects = async (filterParams = {}) => {
-    const res = await API.get("/projects", { params: filterParams });
-    setProjects(res.data);
+    try {
+      const res = await API.get("/projects", { params: filterParams });
+      setProjects(res.data);
+      if (filterParams && res.data.length === 0) {
+        alert("No projects match your filter criteria!");
+      }
+    } catch (err) {
+      alert("Failed to load projects. Please try again.");
+      console.error(err);
+    }
   };
 
   useEffect(() => {
@@ -33,12 +41,36 @@ export default function Project() {
   }, []);
 
   const submit = async () => {
-    const fd = new FormData();
-    Object.keys(form).forEach((k) => fd.append(k, form[k]));
-    if (image) fd.append("image", image);
+    // Validation
+    if (!form.name || !form.location || !form.description || !form.price || !form.category || !form.available) {
+      alert("Please fill in all required fields!");
+      return;
+    }
 
-    await API.post("/projects/upload", fd);
-    loadProjects();
+    try {
+      const fd = new FormData();
+      Object.keys(form).forEach((k) => fd.append(k, form[k]));
+      if (image) fd.append("image", image);
+
+      await API.post("/projects/upload", fd);
+      alert("Project added successfully! ✅");
+
+      // Reset form
+      setForm({
+        name: "",
+        location: "",
+        description: "",
+        price: "",
+        category: "",
+        available: "",
+      });
+      setImage(null);
+
+      loadProjects(); // refresh project list
+    } catch (err) {
+      alert("Failed to add project. Please try again.");
+      console.error(err);
+    }
   };
 
   const handleFilterChange = (e) => {
@@ -62,26 +94,32 @@ export default function Project() {
       <div className="add-project-section">
         <input
           placeholder="Name"
+          value={form.name}
           onChange={(e) => setForm({ ...form, name: e.target.value })}
         />
         <input
           placeholder="Location"
+          value={form.location}
           onChange={(e) => setForm({ ...form, location: e.target.value })}
         />
         <input
           placeholder="Description"
+          value={form.description}
           onChange={(e) => setForm({ ...form, description: e.target.value })}
         />
         <input
           placeholder="Price"
           type="number"
+          value={form.price}
           onChange={(e) => setForm({ ...form, price: e.target.value })}
         />
         <input
           placeholder="Category"
+          value={form.category}
           onChange={(e) => setForm({ ...form, category: e.target.value })}
         />
         <select
+          value={form.available}
           onChange={(e) => setForm({ ...form, available: e.target.value })}
         >
           <option value="">Select Availability</option>

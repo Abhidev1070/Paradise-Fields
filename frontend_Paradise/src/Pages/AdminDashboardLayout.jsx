@@ -20,7 +20,7 @@ const menuItems = [
   { name: "Projects", icon: Building2 },
   { name: "Plots", icon: Map },
   { name: "Inquiries", icon: MessageSquare },
-  { name: "Upload Image", icon: Image },
+  // { name: "Upload Image", icon: Image },
   { name: "Logout", icon: LogOut }
 ];
 
@@ -30,9 +30,22 @@ export default function AdminDashboardLayout({ setToken }) {
   useEffect(() => {
     const token = localStorage.getItem("token");
     if (!token) {
+      alert("You must login first!");
       window.location.href = "/"; // redirect to login if no token
     }
   }, []);
+
+  const handleMenuClick = (name) => {
+    if (name === "Logout") {
+      localStorage.removeItem("token");
+      setToken(null);
+      alert("You have been logged out!"); // alert message
+      return;
+    }
+
+    setActive(name);
+    alert(`Switched to ${name} section`); // alert when changing tab
+  };
 
   const componentsMap = {
     Dashboard: () => (
@@ -44,12 +57,7 @@ export default function AdminDashboardLayout({ setToken }) {
     Projects: Project,
     Plots: Plot,
     Inquiries: Inquiry,
-    "Upload Image": ImageUpload,
-    Logout: () => {
-      localStorage.removeItem("token");
-      setToken(null); // update App state
-      return null; // render nothing
-    }
+    "Upload Image": ImageUpload
   };
 
   const ActiveComponent = componentsMap[active];
@@ -67,7 +75,7 @@ export default function AdminDashboardLayout({ setToken }) {
             return (
               <button
                 key={item.name}
-                onClick={() => setActive(item.name)}
+                onClick={() => handleMenuClick(item.name)}
                 className={`sidebar-button ${isActive ? "active" : ""}`}
               >
                 <Icon size={20} style={{ marginRight: "8px" }} />

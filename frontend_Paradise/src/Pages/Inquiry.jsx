@@ -16,44 +16,89 @@ export default function Inquiry() {
     plotId: ""
   });
 
-  const load = () => {
-    API.get("/projects").then(r => setProjects(r.data));
-    API.get("/plots").then(r => setPlots(r.data));
-    API.get("/inquiries").then(r => setInquiries(r.data));
+  const load = async () => {
+    try {
+      const [projectsRes, plotsRes, inquiriesRes] = await Promise.all([
+        API.get("/projects"),
+        API.get("/plots"),
+        API.get("/inquiries")
+      ]);
+      setProjects(projectsRes.data);
+      setPlots(plotsRes.data);
+      setInquiries(inquiriesRes.data);
+    } catch (err) {
+      alert("Failed to load data. Please try again.");
+      console.error(err);
+    }
   };
 
-  useEffect(() => { load(); }, []);
+  useEffect(() => {
+    load();
+  }, []);
 
   const submit = async () => {
-    await API.post("/inquiries", form);
-    alert("Inquiry submitted");
-    load();
+    // Basic validation
+    if (!form.name || !form.phone || !form.email || !form.message) {
+      alert("Please fill in all required fields!");
+      return;
+    }
+
+    try {
+      await API.post("/inquiries", form);
+      alert("Inquiry submitted successfully! ✅");
+      setForm({
+        name: "",
+        phone: "",
+        email: "",
+        message: "",
+        projectId: "",
+        plotId: ""
+      });
+      load();
+    } catch (err) {
+      alert("Failed to submit inquiry. Please try again.");
+      console.error(err);
+    }
   };
 
   return (
     <div className="inquiry-page">
       <h2>Send Inquiry</h2>
       <div className="form-section">
-        <input placeholder="Name"
+        <input
+          placeholder="Name"
+          value={form.name}
           onChange={e => setForm({ ...form, name: e.target.value })}
         />
-        <input placeholder="Phone"
+        <input
+          placeholder="Phone"
+          value={form.phone}
           onChange={e => setForm({ ...form, phone: e.target.value })}
         />
-        <input placeholder="Email"
+        <input
+          placeholder="Email"
+          value={form.email}
           onChange={e => setForm({ ...form, email: e.target.value })}
         />
-        <textarea placeholder="Message"
+        <textarea
+          placeholder="Message"
+          value={form.message}
           onChange={e => setForm({ ...form, message: e.target.value })}
         />
-        <select onChange={e => setForm({ ...form, projectId: e.target.value })}>
-          <option>Select Project</option>
+        <select
+          value={form.projectId}
+          onChange={e => setForm({ ...form, projectId: e.target.value })}
+        >
+          <option value="">Select Project</option>
           {projects.map(p => (
             <option key={p.id} value={p.id}>{p.name}</option>
           ))}
         </select>
-        <select onChange={e => setForm({ ...form, plotId: e.target.value })}>
-          <option>Select Plot</option>
+        <select
+          value={form.plotId}
+          onChange={e => setForm({ ...form, plotId: e.target.value })}
+        >
+          <option value="">Select Plot</option>
           {plots.map(p => (
             <option key={p.id} value={p.id}>Plot {p.id}</option>
           ))}
@@ -61,7 +106,7 @@ export default function Inquiry() {
         <button onClick={submit}>Submit</button>
       </div>
 
-      <hr/>
+      <hr />
 
       <h2>All Inquiries</h2>
       {inquiries.map(i => (

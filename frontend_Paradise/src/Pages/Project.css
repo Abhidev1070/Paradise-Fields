@@ -1,45 +1,37 @@
-/* Reset */
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
-
-div {
-  margin: 0;
-  padding: 0;
-}
-
-/* Container for page */
+/* ==========================
+   PROJECT PAGE
+========================== */
 .project-page {
   padding: 30px;
   background-color: #f9fafb;
   min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 /* Headings */
 h2 {
   margin: 20px 0 10px;
-  color: #4f46e5;
+  color: #1e3a8a;
 }
 
 /* Forms */
 input, select, button {
-  padding: 10px 12px;
-  margin: 5px;
-  border-radius: 6px;
+  padding: 12px 15px;
+  margin: 5px 0;
+  border-radius: 8px;
   border: 1px solid #d1d5db;
   font-size: 14px;
+  width: 100%;
 }
 
 input:focus, select:focus {
-  border: 2px solid #000000;
+  border: 2px solid #1e3a8a;
   outline: none;
 }
 
+/* Buttons */
 button {
-  background-color: #000000;
+  background-color: #1e3a8a;
   color: white;
   border: none;
   cursor: pointer;
@@ -47,7 +39,7 @@ button {
 }
 
 button:hover {
-  background-color: #000000;
+  background-color: #2563eb;
   transform: translateY(-1px);
 }
 
@@ -57,7 +49,7 @@ button:hover {
   padding: 20px;
   border-radius: 12px;
   margin-bottom: 15px;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
 }
 
 .project-card img {
@@ -67,19 +59,15 @@ button:hover {
   height: auto;
 }
 
-/* Filter section */
-.filter-section {
+/* Filter & Add Project section */
+.filter-section, .add-project-section {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
   margin-bottom: 20px;
 }
 
-/* Add project section */
 .add-project-section {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
   margin-bottom: 30px;
 }
 

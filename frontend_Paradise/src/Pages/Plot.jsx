@@ -16,47 +16,93 @@ export default function Plot() {
     status: ""
   });
 
-  const load = () => {
-    API.get("/projects").then(r => setProjects(r.data));
-    API.get("/plots").then(r => setPlots(r.data));
+  const load = async () => {
+    try {
+      const [projectsRes, plotsRes] = await Promise.all([
+        API.get("/projects"),
+        API.get("/plots")
+      ]);
+      setProjects(projectsRes.data);
+      setPlots(plotsRes.data);
+    } catch (err) {
+      alert("Failed to load data. Please try again.");
+      console.error(err);
+    }
   };
 
   useEffect(() => { load(); }, []);
 
   const submit = async () => {
-    const fd = new FormData();
-    Object.keys(form).forEach(k => fd.append(k, form[k]));
-    if (image) fd.append("image", image);
+    // Validation
+    if (!form.projectId || !form.category || !form.plotSize || !form.price || !form.status) {
+      alert("Please fill in all required fields!");
+      return;
+    }
 
-    await API.post("/plots/upload", fd);
-    load();
+    try {
+      const fd = new FormData();
+      Object.keys(form).forEach(k => fd.append(k, form[k]));
+      if (image) fd.append("image", image);
+
+      await API.post("/plots/upload", fd);
+      alert("Plot added successfully! ✅");
+
+      // Reset form
+      setForm({
+        projectId: "",
+        category: "",
+        plotSize: "",
+        price: "",
+        amenities: "",
+        status: ""
+      });
+      setImage(null);
+
+      load(); // refresh plot list
+    } catch (err) {
+      alert("Failed to add plot. Please try again.");
+      console.error(err);
+    }
   };
 
   return (
     <div className="plot-page">
       <h2>Add Plot</h2>
       <div className="add-plot-section">
-        <select onChange={e => setForm({ ...form, projectId: e.target.value })}>
-          <option>Select Project</option>
+        <select
+          value={form.projectId}
+          onChange={e => setForm({ ...form, projectId: e.target.value })}
+        >
+          <option value="">Select Project</option>
           {projects.map(p => (
             <option key={p.id} value={p.id}>{p.name}</option>
           ))}
         </select>
 
-        <input placeholder="Category"
+        <input
+          placeholder="Category"
+          value={form.category}
           onChange={e => setForm({ ...form, category: e.target.value })}
         />
-        <input placeholder="Size"
+        <input
+          placeholder="Size"
+          value={form.plotSize}
           onChange={e => setForm({ ...form, plotSize: e.target.value })}
         />
-        <input placeholder="Price"
+        <input
+          placeholder="Price"
           type="number"
+          value={form.price}
           onChange={e => setForm({ ...form, price: e.target.value })}
         />
-        <input placeholder="Amenities"
+        <input
+          placeholder="Amenities"
+          value={form.amenities}
           onChange={e => setForm({ ...form, amenities: e.target.value })}
         />
-        <input placeholder="Status"
+        <input
+          placeholder="Status"
+          value={form.status}
           onChange={e => setForm({ ...form, status: e.target.value })}
         />
         <input type="file" onChange={e => setImage(e.target.files[0])} />
@@ -68,7 +114,7 @@ export default function Plot() {
       <h2>Plot List</h2>
       {plots.map(p => (
         <div className="plot-card" key={p.id}>
-          <p>Project: {p.project?.name}</p>
+          <p>Project: {p.project?.name || "N/A"}</p>
           <p>Size: {p.plotSize}</p>
           <p>Price: ₹{p.price}</p>
           <p>Amenities: {p.amenities}</p>
